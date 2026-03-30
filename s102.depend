@@ -1,0 +1,37 @@
+# depslib dependency file v1.0
+1732718387 source:z:\r101-initdev2\projet\s102\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1732718387 source:z:\r101-initdev2\projet\s102\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
+1733323061 source:z:\r101-initdev2\projet\s102\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"Image.h"
+	"Personnage.h"
+
+1733323793 source:z:\r101-initdev2\projet\s102\src\personnage.cpp
+	"Personnage.h"
+	"Image.h"
+	<string>
+	<vector>
+
+1732718388 source:z:\s102(2)\src\image.cpp
+	<SDL_image.h>
+	<exception>
+	"Image.h"
+
+1733324518 source:z:\s102(2)\src\main.cpp
+	<vector>
+	"Moteur.h"
+	"Image.h"
+	"Personnage.h"
+
+1732718388 source:z:\s102(2)\src\moteur.cpp
+	<SDL_image.h>
+	"Moteur.h"
+
